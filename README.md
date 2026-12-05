@@ -78,6 +78,7 @@ Agents that wrap or compose generative video models for controllable, multi-shot
 - [GenMAC](https://karine-h.github.io/GenMAC/) — Iterative DESIGN / GENERATION / REDESIGN multi-agent loop for compositional text-to-video (AAAI 2025). [`paper`](https://arxiv.org/abs/2412.04440)
 - [Video-as-Agent/VideoAgent](https://github.com/Video-as-Agent/VideoAgent) — Self-improving video generation that refines plans with VLM and execution feedback (for embodied planning). [`paper`](https://arxiv.org/abs/2410.10076) `code`
 - [Vibe AIGC](https://arxiv.org/abs/2602.04575) — Paradigm paper on agentic orchestration as a bridge between high-level creator intent and stochastic generative models. `paper`
+- [Filmworkbench](https://github.com/martinsommer3-oss/Filmworkbench) — A coding agent plans shots, renders them locally with MiniMax H3 in ComfyUI, and edits them into a short film. `code`
 
 ## Video Understanding Agents (for Production)
 
