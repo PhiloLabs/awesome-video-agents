@@ -106,6 +106,8 @@ Agents and MCP servers that let LLMs drive professional editors (Premiere, DaVin
 - [remyxai/FFMPerative](https://github.com/remyxai/FFMPerative) — LLM-powered chat copilot that composes FFmpeg edits from natural language. `code`
 - [BAAI-Agents/Cradle](https://github.com/BAAI-Agents/Cradle) — Generalist computer-control agent (screen-in, keyboard/mouse-out) that can drive CapCut, Meitu, and other editors. [`paper`](https://arxiv.org/abs/2403.03186) `code`
 - [showlab/Kiwi-Edit](https://github.com/showlab/Kiwi-Edit) — Unified open-source framework for instruction-guided and reference-guided video editing in natural language. [`paper`](https://arxiv.org/abs/2603.02175) `code`
+- [CancelYourSaas/hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp) — MCP server that turns long videos into branded, captioned vertical shorts; the agent picks moments. `code`
+- [CancelYourSaas/slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp) — MCP server that renders TikTok/Instagram photo slideshows from agent-written slides. `code`
 
 ## Related Surveys & Papers
 
