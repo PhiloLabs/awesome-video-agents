@@ -73,6 +73,8 @@ Agents focused on editing existing footage — cut planning, trimming, montage, 
 
 Agents that wrap or compose generative video models for controllable, multi-shot, or long-form output.
 
+- [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) — Composes a narrated, captioned video from a brief and lets an agent revise it by task ID via a metered API. `code`
+
 - [lichao-sun/Mora](https://github.com/lichao-sun/Mora) — Generalist video generation via a multi-agent framework that composes specialized visual agents to cover T2V / I2V / editing tasks. [`paper`](https://arxiv.org/abs/2403.13248) `code`
 - [DuNGEOnmassster/VideoGen-of-Thought](https://github.com/DuNGEOnmassster/VideoGen-of-Thought) — Step-by-step multi-shot video synthesis from one sentence via dynamic storyline modeling (NeurIPS 2025 Workshop). [`paper`](https://arxiv.org/abs/2503.15138) `code`
 - [GenMAC](https://karine-h.github.io/GenMAC/) — Iterative DESIGN / GENERATION / REDESIGN multi-agent loop for compositional text-to-video (AAAI 2025). [`paper`](https://arxiv.org/abs/2412.04440)
